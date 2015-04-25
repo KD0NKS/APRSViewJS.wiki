@@ -1,4 +1,5 @@
-# Wishlist
+This list is compiled by several people and is no guarantee they will be implemented.
+
 * Full APRS Specification support - all versions
 * Integrated callsign database
 * Overlays
