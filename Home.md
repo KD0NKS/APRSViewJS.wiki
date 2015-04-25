@@ -1,5 +1,5 @@
 # Goal
-Make an easy to use APRS client application that is easy to use with little or no instruction.
+Make an intuitive, cross platform APRS client without losing flexibility and functionality.
 
 # Requirements
 * Maps must be available offline.
@@ -8,3 +8,6 @@ Make an easy to use APRS client application that is easy to use with little or n
 
 # Developer Reference
 * [Landmines](https://github.com/KD0NKS/APRSViewJS/wiki/Landmines)
+
+# Support
+Support is always welcome!  At this point, any testing and development help is much appreciated!
