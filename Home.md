@@ -6,6 +6,9 @@ Make an intuitive, cross platform APRS client without losing flexibility and fun
 * Application must use minimal amounts of resources.
 * Source code must be available to everybody in case the creator gets hit by a bus.
 
+# Help
+* [User Guide](https://github.com/KD0NKS/APRSViewJS/wiki/User-Guide)
+
 # Developer Reference
 * [Landmines](https://github.com/KD0NKS/APRSViewJS/wiki/Landmines)
 
