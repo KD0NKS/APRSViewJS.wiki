@@ -1,1 +1,1 @@
-!IMPORTANT - This covers how to use the optionsPane Branch.  This branch includes lots of features that makes APRSViewJS more user friendly and easier to configure.
+Use the optionsPane Branch.  This branch includes lots of features that makes APRSViewJS more user friendly and easier to configure.
