@@ -13,6 +13,6 @@ Both of these use the AGWPE data connection type and can be used interchangeably
 
 # Sending Data
 ## Position Packets
-## Messages
+## Messaging
 * Sending the messages
 * Ack Messages
