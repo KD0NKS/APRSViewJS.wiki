@@ -10,3 +10,9 @@ Due to our lack of equipment to test with, APRSViewJS is only known to work with
 * [Dire Wolf](http://www.sv2agw.com/downloads/)
 
 Both of these use the AGWPE data connection type and can be used interchangeably without additional configuration.
+
+# Sending Data
+## Position Packets
+## Messages
+* Sending the messages
+* Ack Messages
