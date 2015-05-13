@@ -7,6 +7,11 @@ To set your station up, click on the settings tab at the top of the window.  Her
 You may set your station's coordinates by going to the map and right clicking.  A menu will pop up, click "Set my station position to here".
 
 # Connection Settings
+To add or edit connections to a JavAPRS, APRSC, AGWPE, or Dire Wolf, click on the settings tab, then on the connections sub tab.
+
+To add a new connection, click the new connection button, select the connection type, and fill out the connection information.
+
+To edit the connection, click on one of the existing connection names.  A panel will expand displaying more information about the connection.  Click the edit button at the bottom of that panel.
 
 ## TNC Support
 Due to our lack of equipment to test with, APRSViewJS is only known to work with 2 sound card TNCs:
