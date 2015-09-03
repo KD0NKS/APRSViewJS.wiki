@@ -13,6 +13,7 @@ To add a new connection, click the new connection button, select the connection 
 
 To edit the connection, click on one of the existing connection names.  A panel will expand displaying more information about the connection.  Click the edit button at the bottom of that panel.
 
+## APRS-IS Connections
 For help setting up a filter, please see these two guides: [http://www.aprs-is.net/javaprsfilter.aspx](http://www.aprs-is.net/javaprsfilter.aspx) [http://wa8lmf.net/aprs/JAVaprsFilters.htm](http://wa8lmf.net/aprs/JAVaprsFilters.htm).  Do not include the word "filter" as the application will include that for you.
 
 ## TNC Support
