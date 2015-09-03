@@ -13,6 +13,8 @@ To add a new connection, click the new connection button, select the connection 
 
 To edit the connection, click on one of the existing connection names.  A panel will expand displaying more information about the connection.  Click the edit button at the bottom of that panel.
 
+For help setting up a filter, please see these two guides: [http://www.aprs-is.net/javaprsfilter.aspx](http://www.aprs-is.net/javaprsfilter.aspx) [http://wa8lmf.net/aprs/JAVaprsFilters.htm](http://wa8lmf.net/aprs/JAVaprsFilters.htm).  Do not include the word "filter" as the application will include that for you.
+
 ## TNC Support
 Due to our lack of equipment to test with, APRSViewJS is only known to work with 2 sound card TNCs:
 * [AGWPE](http://www.sv2agw.com/downloads/)
