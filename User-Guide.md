@@ -28,3 +28,7 @@ Both of these use the AGWPE data connection type and can be used interchangeably
 ## Messaging
 * Sending the messages
 * Ack Messages
+
+# UI
+## Maps
+* To access maps offline, you must first store them by selecting the base map you want accessible, pan and zoom through all tiles and layers you will need.  While admittedly annoying, this prevents excessive storage requirements by storing only what you need.
