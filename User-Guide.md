@@ -25,7 +25,10 @@ Both of these use the AGWPE data connection type and can be used interchangeably
 ## Position Packets
 ## Messaging
 * Sending the messages
+** Messaging does not support requesting acknowledgement nor auto resend at this time.  When sending a message, you can request an acknowledgement by appending a '{' along with a message number.
 * Ack Messages
+** APRSViewJS WILL automatically acknowledge messages sent to your station.
+** In the messages tab, messages that have been sent, but no ack was sent by the destination station appear as red.  Ack'ed messages will turn green 
 
 # UI
 ## Maps
