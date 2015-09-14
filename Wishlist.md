@@ -12,8 +12,6 @@ This list is compiled by several people and is no guarantee they will be impleme
 * Raw Packet output (without consuming too many resources)
 * Full AX.25 header parsing
 * Full AGW Support
-* Station type filtering
-* Packet type filtering
 * Native KISS TNC support
 * Native TNC2 support
 * IGate capabilities
