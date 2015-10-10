@@ -39,11 +39,12 @@ Both of these use the AGWPE data connection type and can be used interchangeably
 * Yes, this is very buggy on a Raspberry Pi, there is probably nothing that can be done to fix this until NW better supports ARM processors.
 * Yes, running this on a Raspberry Pi can be a very frustrating endeavor.
 * Bug reports will most likely immediately tagged as will not fix.
-* The unit this has been tested with is clocked to 900mhz, running Ubuntu Mate, pushing a 24" monitor.
+* The testing unit runs Ubuntu Mate, pushing a 24" monitor, 1Ghz overclock/overvolt using these [instructions](http://haydenjames.io/raspberry-pi-2-overclock/).  The gpu_mem settings greatly improve stability.
   * Please use caution when over clocking, make sure adequate cooling is in place.
   * Over clocking can destroy your equipment if not done properly or over done.
   * This can also void your warranty!
 * DO NOT try zooming in on a map until the Latitude down in the lower left hand corner starts reading properly - this is very annoying!
+  * If you are going to zoom in our out, clear all stations before doing so.
 * Use very small radius filter when connecting to JavAPRS-IS or APRSC servers.
 * Use heavy filtering
 * Set your map at the zoom level you want and leave it!  It's actually pretty stable this way.
