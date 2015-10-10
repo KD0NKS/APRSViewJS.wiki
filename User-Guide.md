@@ -43,6 +43,7 @@ Both of these use the AGWPE data connection type and can be used interchangeably
   * Please use caution when over clocking, make sure adequate cooling is in place.
   * Over clocking can destroy your equipment if not done properly or over done.
   * This can also void your warranty!
+  * Make sure you have a beefy power adapter! (I use a powered hub and all )
 * DO NOT try zooming in on a map until the Latitude down in the lower left hand corner starts reading properly - this is very annoying!
   * If you are going to zoom in our out, clear all stations before doing so.
 * Use very small radius filter when connecting to JavAPRS-IS or APRSC servers.
