@@ -4,6 +4,7 @@ Make an intuitive, cross platform APRS client without losing flexibility and fun
 # Requirements
 * Maps must be available offline.
 * Application must use minimal amounts of resources.
+  * Be able to run on a RaspberryPi 2 under load from a mobile unit.
 * Source code must be available to everybody in case the creator gets hit by a bus.
 
 # Help
