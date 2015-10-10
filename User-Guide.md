@@ -37,7 +37,7 @@ Both of these use the AGWPE data connection type and can be used interchangeably
 
 # Raspberry Pi 2 Tips
 * Yes, this is very buggy on a Raspberry Pi, there is probably nothing that can be done to fix this until NW better supports ARM processors.
-* Yes, this can be a very frustrating endeavor.
+* Yes, running this on a Raspberry Pi can be a very frustrating endeavor.
 * Bug reports will most likely immediately tagged as will not fix.
 * The unit this has been tested with is clocked to 900mhz.
   * Please use caution when over clocking, make sure adequate cooling is in place.
@@ -46,3 +46,4 @@ Both of these use the AGWPE data connection type and can be used interchangeably
 * DO NOT try zooming in on a map until the Latitude down in the lower left hand corner starts reading properly - this is very annoying!
 * Use very small radius filter when connecting to JavAPRS-IS or APRSC servers.
 * Use heavy filtering
+* Set your map at the zoom level you want and leave it!  It's actually pretty stable this way.
