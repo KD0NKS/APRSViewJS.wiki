@@ -39,7 +39,7 @@ Both of these use the AGWPE data connection type and can be used interchangeably
 * Yes, this is very buggy on a Raspberry Pi, there is probably nothing that can be done to fix this until NW better supports ARM processors.
 * Yes, running this on a Raspberry Pi can be a very frustrating endeavor.
 * Bug reports will most likely immediately tagged as will not fix.
-* The unit this has been tested with is clocked to 900mhz.
+* The unit this has been tested with is clocked to 900mhz, running Ubuntu Mate, pushing a 24" monitor.
   * Please use caution when over clocking, make sure adequate cooling is in place.
   * Over clocking can destroy your equipment if not done properly or over done.
   * This can also void your warranty!
