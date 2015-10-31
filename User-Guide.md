@@ -38,15 +38,16 @@ Both of these use the AGWPE data connection type and can be used interchangeably
 # Raspberry Pi 2 Tips
 * Yes, this is very buggy on a Raspberry Pi, there is probably nothing that can be done to fix this until NW better supports ARM processors.
 * Yes, running this on a Raspberry Pi can be a very frustrating endeavor.
+  * While not all features currently work or using them may cause crashes, try the Optimization branch, performance is much better and has proven more stable for the Raspberry Pi as this branch was designed to minimize bugs and maximize performance.
+  * DO NOT try zooming in on a map until the Latitude down in the lower left hand corner starts reading properly - this is very annoying!
+    * If you are going to zoom in our out, clear all stations before doing so.
+    * Crashes when zooming may have to do with trails, but this has not been confirmed.
+  * Use very small radius filter when connecting to JavAPRS-IS or APRSC servers.
+  * Use heavy filtering
+  * Set your map at the zoom level you want and leave it!  It's actually pretty stable this way.
 * Bug reports will most likely immediately tagged as will not fix.
 * The testing unit runs Ubuntu Mate, pushing a 24" monitor, 1Ghz overclock/overvolt using these [instructions](http://haydenjames.io/raspberry-pi-2-overclock/).  The gpu_mem settings greatly improve stability.
   * Please use caution when over clocking, make sure adequate cooling is in place.
   * Over clocking can destroy your equipment if not done properly or over done.
   * This can also void your warranty!
   * Make sure you have a beefy power adapter! (I use a powered hub)
-* DO NOT try zooming in on a map until the Latitude down in the lower left hand corner starts reading properly - this is very annoying!
-  * If you are going to zoom in our out, clear all stations before doing so.
-    * Crashes when zooming may have to do with trails, but this has not been confirmed.
-* Use very small radius filter when connecting to JavAPRS-IS or APRSC servers.
-* Use heavy filtering
-* Set your map at the zoom level you want and leave it!  It's actually pretty stable this way.
